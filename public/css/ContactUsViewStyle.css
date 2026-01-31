@@ -1,0 +1,271 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #F9F5EB;
+  color: #1C3879;
+  padding: 0;
+  height: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+header {
+  background-color: #1C3879;
+  color: white;
+  padding: 0.6rem 0;
+}
+
+.navbar {
+  padding: 0;
+}
+
+.navbar-toggler {
+  border: none;
+  color: white;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  background-color: white;
+  color: #1C3879;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.nav-link {
+  color: white !important;
+  padding: 0.5rem 1rem !important;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: #1C3879;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    z-index: 1000;
+    text-align: center;
+  }
+
+  .navbar-nav {
+    width: 100%;
+  }
+
+  .nav-item {
+    margin: 0.5rem 0;
+  }
+}
+
+section {
+  flex: 1;
+  padding: 40px 0;
+}
+
+.search-container {
+  background-color: #EAE3D2;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.title {
+  color: #1C3879;
+  margin-bottom: 25px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.search-field {
+  flex: 1;
+  min-width: 200px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #607EAA;
+  box-shadow: 0 0 0 3px rgba(96, 126, 170, 0.2);
+  outline: none;
+}
+
+.btn {
+  background-color: #607EAA !important;
+  color: white !important;
+  padding: 12px 25px;
+  border: none !important;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+  min-width: 140px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus,
+.btn:active {
+  background-color: #607EAA !important;
+  color: white !important;
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  outline: none !important;
+}
+
+.btn i {
+  color: white !important;
+}
+
+.results-container {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #607EAA;
+  color: white;
+  padding: 15px 10px;
+  text-align: left;
+}
+
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #F9F5EB;
+}
+
+tr:hover {
+  background-color: #EAE3D2;
+}
+
+footer {
+  background-color: #1C3879;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .search-field {
+    flex: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .search-box {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .results-container {
+    padding: 15px;
+  }
+
+  input, select {
+    font-size: 14px;
+  }
+
+  th, td {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-box {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .results-container {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 992px) {
+  .search-box {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .btn {
+    min-width: 160px;
+  }
+
+  table {
+    font-size: 15px;
+  }
+
+  th, td {
+    padding: 12px;
+  }
+}

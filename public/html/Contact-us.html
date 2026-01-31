@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="../css/ContactUsStyle.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid p-0">
+                    <a class="navbar-brand" href="#">
+                        <div class="logo-icon"><i class="fas fa-heartbeat"></i></div>
+                        surgeSync
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <i class="fas fa-bars text-white"></i>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="Index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="About-us.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="Contact-us.html">Contact Us</a></li>
+                            <li class="nav-item"><a class="nav-link" href="form.html">Form</a></li>
+                            <li class="nav-item"><a class="nav-link" href="SurgeryRecords.html">Surgery Records</a></li>
+                            <li class="nav-item"><a class="nav-link" href="ContactUsView.html">View Contacts</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-container">
+            <h2 class="visually-hidden">Contact Information</h2>
+            <aside>
+                <h2>Get in Touch</h2>
+                <div class="contact-methods-container">
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h5>Phone Number</h5>
+                            <p>(+966) 53 027 9975</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h5>Email Address</h5>
+                            <p>contact.surgeSync@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="../media/contactus.svg" alt="Contact us picture" class="floating-animation">
+                </div>
+            </aside>
+
+            <article class="form-article">
+                <h2>Contact Us</h2>
+                <form id="contactForm" autocomplete="off">
+                    <div class="two-cols">
+                        <div class="form-group">
+                            <label for="firstName" class="form-label required-field">First Name</label>
+                            <input type="text" class="form-control" id="firstName" name="firstName"
+                            required pattern="[A-Za-z]{2,20}" title="Only English letters, 2 to 20 characters" maxlength="20" minlength="2">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName" class="form-label required-field">Last Name</label>
+                            <input type="text" class="form-control" id="lastName" name="lastName"
+                            required pattern="[A-Za-z]{2,20}" title="Only English letters, 2 to 20 characters" maxlength="20" minlength="2">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender" class="form-label required-field">Gender</label>
+                        <select class="form-select" name="gender" id="gender" required>
+                            <option value="" selected disabled>Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile" class="form-label required-field">Mobile</label>
+                        <input type="tel" class="form-control" id="mobile" name="mobile"
+                        required pattern="[0-9]{9}" title="Mobile must be exactly 9 digits" maxlength="9" minlength="9">
+                    </div>
+                    <div class="two-cols">
+                        <div class="form-group">
+                            <label for="dob" class="form-label required-field">Date of Birth</label>
+                            <input type="date" class="form-control" id="dob" name="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label required-field">Email Address</label>
+                            <input type="email" class="form-control" id="email" name="email"
+                            required maxlength="150" minlength="5" title="Enter a valid email address" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="language" class="form-label required-field">Preferred Language</label>
+                        <select class="form-select" id="language" name="language" required>
+                            <option value="" selected disabled>Select language</option>
+                            <option value="english">English</option>
+                            <option value="arabic">Arabic</option>
+                            <option value="french">French</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label required-field">Message</label>
+                        <textarea class="form-control" id="message" name="message"
+                        required maxlength="300" minlength="10" rows="3" title="Message must not be empty"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <i class="fas fa-paper-plane me-2"></i> Send Message
+                    </button>
+                    <div id="msg" class="alert alert-danger mt-3 d-none" role="alert"></div>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="mb-0">&copy; 2025 surgeSync. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/ContactUsValidation.js"></script>
+    <script src="../js/ContactUsScript.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
